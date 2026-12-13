@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Kitchen guide cover">
+<rect width="800" height="450" fill="#f4f4f2"/><circle cx="80" cy="90" r="34" fill="#b3541e" opacity="0.14"/><circle cx="230" cy="160" r="47" fill="#b3541e" opacity="0.22"/><circle cx="380" cy="230" r="60" fill="#b3541e" opacity="0.30"/><circle cx="530" cy="90" r="43" fill="#b3541e" opacity="0.38"/><circle cx="680" cy="160" r="56" fill="#b3541e" opacity="0.46"/>
+<rect x="70" y="300" width="660" height="6" fill="#b3541e"/>
+<text x="70" y="360" font-family="Georgia, serif" font-size="44" fill="#1a1a1a">Kitchen</text>
+<text x="70" y="400" font-family="Arial, sans-serif" font-size="20" fill="#555555">NorthPeak Home Guide buying guide</text>
+<text x="680" y="110" font-family="Georgia, serif" font-size="54" fill="#b3541e">K</text>
+</svg>
